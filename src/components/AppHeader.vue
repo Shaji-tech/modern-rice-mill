@@ -2,7 +2,7 @@
   <header class="header">
     <div class="container nav-container">
       <router-link to="/" class="brand">
-        <img src="@/assets/Logo.png" alt="RP Logo" class="logo" />
+        <img src="@/assets/logo.png" alt="RP Logo" class="logo" />
         <div class="title-group">
           <h1 class="title">RP Modern Rice Mill</h1>
           <span class="tagline">Quality Since 1985</span>
